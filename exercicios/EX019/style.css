@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgb(174, 244, 174);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: rgb(31, 106, 31) ;
+}
+
+h1#principal{
+    text-align: center;
+    background-color: rgb(3, 63, 3);
+    color: white;
+}
+
+h2{
+    color: rgb(9, 165, 9);
+} 
+
+.basico{
+
+    color: rgb(9, 165, 9); 
+    font-weight: bolder; 
+}
+
+.intermediario{
+
+    color: rgb(184, 158, 6);
+    font-weight: bolder;
+}
+
+.avancado{
+    color: rgb(194, 9, 9);
+}
+
+.destaque{
+    background-color: rgba(246, 246, 182, 0.673);
+}
